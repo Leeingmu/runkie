@@ -1,0 +1,17 @@
+:root { --bg: #F5F0E1; --card: #FFFFFF; --ink: #1F1B16; --sub: #6B6355; --line: #C9C2B2; --accent: #21756F; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px max(16px, env(safe-area-inset-left)) 64px; display: grid; gap: 20px; }
+h1 { font-size: 28px; margin: 0; }
+h2 { font-size: 18px; margin: 0 0 8px; }
+p { margin: 0 0 8px; }
+.lead { font-size: 17px; }
+.meta, .crumb { color: var(--sub); font-size: 14px; }
+section { background: var(--card); border: 2px solid var(--ink); border-radius: 6px; box-shadow: 4px 4px 0 var(--ink); padding: 16px; }
+table { border-collapse: collapse; width: 100%; margin-bottom: 8px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+th { width: 8.5em; color: var(--sub); font-weight: 600; font-size: 14px; }
+a { color: var(--accent); }
+.contact span { font-weight: 600; user-select: all; }
+ul { margin: 0; padding-left: 20px; }
+@media (max-width: 480px) { th { width: 6.5em; } }
